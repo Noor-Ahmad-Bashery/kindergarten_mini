@@ -1,0 +1,13 @@
+.form-group span{
+    position: absolute;
+    bottom: -7px;
+    right: 140px;
+    font-size: 14px;
+    color: red;
+}
+.form-group span i{
+    color: seagreen;
+}
+#subir-error{
+    color: red;
+}
